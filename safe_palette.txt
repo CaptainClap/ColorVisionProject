@@ -6,4 +6,18 @@ Blue 0 114 178
 Vermillion 213 94 0
 ReddishPurple 204 121 167
 Black 0 0 0
-// Okabe-Ito general colorblind-safe palette
+White 255 255 255
+Gray 187 187 187
+SteelBlue 68 119 170
+Cyan 102 204 238
+Green 34 136 51
+Sand 204 187 68
+Rose 238 102 119
+Magenta 170 51 119
+Indigo 51 34 136
+Teal 68 170 153
+DarkGreen 17 119 51
+Olive 153 153 51
+Wine 136 34 85
+Purple 170 68 153
+// Okabe-Ito and Paul Tol general colorblind-safe palettes
